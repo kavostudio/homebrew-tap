@@ -12,7 +12,6 @@ cask "moonvert" do
   app "Moonvert.app"
 
   zap trash: [
-    "~/Library/Application Support/moonvert",
     "~/Library/Caches/dev.kavostudio.moonvert",
     "~/Library/Caches/dev.kavostudio.moonvert.ShipIt",
     "~/Library/Preferences/dev.kavostudio.moonvert.plist",
